@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  /* 豆包绿 */
+  --color-primary: #10a37f;
+  --color-primary-hover: #0e906f;
+  
+  /* 气泡背景色 */
+  --color-bubble-user: #e7f5ee; /* 用户气泡浅绿 */
+  --color-bubble-ai: #ffffff;   /* AI 气泡白色 */
+  
+  /* 页面背景 */
+  --color-bg-sidebar: #f9f9f9;
+  --color-bg-main: #ffffff;
+}
+
+/* 全局重置 */
+html, body, #app {
+  height: 100%;
+  margin: 0;
+  overflow: hidden; /* 防止整个页面滚动 */
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
